@@ -41,15 +41,11 @@
 ### 📊 性能实测与分析
 #### 1. 晚高峰测速表现
 
-![测速实测](https://xn--9kqz23b19z.com/img/media/wangaofen-duo.jpg)
+![测速实测](images/liangxinyun-speed.jpg)
 
 #### 2. 流媒体解锁报告
 
-![流媒体解锁](https://xn--9kqz23b19z.com/img/media/lmt.png)
-
-#### 3. 节点链路分析
-
-线路为普通直连，落地清一色 AWS。
+![流媒体解锁](images/liangxinyun-unlock.jpg)
 
 ---
 
