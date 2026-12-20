@@ -2,7 +2,7 @@
 
 > **更新月日：1215**
 
-**[ 👉 点击此处：前往 良心云 官方注册地址](https://bit.ly/4j1Yn3O)**
+**[ 👉 点击此处：前往 良心云 官方注册地址](https://go.travisbreaker34.dpdns.org/liangxinyun)**
 
 ### 📝 我的博客
 
@@ -11,7 +11,7 @@
 ### 📖 品牌介绍
 * **官方名称：** 良心云
 * **官网：** [良心云.com](https://xn--9kqz23b19z.com/#/register?code=hHe72s16)
-* **我的邀请码：** [https://bit.ly/4j1Yn3O](https://bit.ly/4j1Yn3O)
+* **我的邀请码：** [https://go.travisbreaker34.dpdns.org/liangxinyun](https://go.travisbreaker34.dpdns.org/liangxinyun)
 * **行业地位：** 2025 年 8 月偶然在 YT 上看到的，**4 块钱 500G**，妥妥的**灵车**。这个价格不要抱什么希望，当**备用**就行。如果你是**新手小白**也可以试试，这个价位买不到吃亏上当的。2025 年 9 月补充：这家机场**速度还行**，跑下载的有福了（似乎还是无审计？）；2026 年 4 月补充：特殊时期，良心云的**性价比**还在进一步**提高**。
 * 🎁 最新优惠码与测速见博客评测：[{直连} 良心云 低价直连机场](https://travisblog.qzz.io/article/liangxinyun-cheap)
 
@@ -43,7 +43,7 @@
 ---
 
 ### 🚀 快速开始
-1. **[点击这里注册 良心云 账号](https://bit.ly/4j1Yn3O)**
+1. **[点击这里注册 良心云 账号](https://go.travisbreaker34.dpdns.org/liangxinyun)**
 2. 根据您的设备下载对应客户端（Vless / Hysteria2 / Clash 等）。
 3. 导入订阅链接，享受极致专线体验！
 
