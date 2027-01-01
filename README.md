@@ -1,6 +1,6 @@
 # 🌐 良心云 - 低价直连机场
 
-> **更新月日：1215**
+> **更新月日：0101**
 
 **[ 👉 点击此处：前往 良心云 官方注册地址](https://go.travisbreaker34.dpdns.org/liangxinyun)**
 
